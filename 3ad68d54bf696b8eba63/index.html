@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh"><meta charset="utf-8">
+<title>生产5090 vs tela · 同case左右并排</title>
+<style>
+body{background:#0f172a;color:#e5e7eb;font:14px/1.5 -apple-system,"PingFang SC",sans-serif;margin:0;padding:24px}
+h1{font-size:18px;margin:0 0 6px}
+.sub{color:#94a3b8;font-size:12.5px;margin-bottom:10px}
+.verdict{background:#14532d;border:1px solid #16a34a;border-radius:8px;padding:10px 14px;font-size:13px;margin-bottom:18px;color:#dcfce7}
+.timing{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:12px 16px;margin-bottom:18px;font-size:12.5px}
+.timing b{color:#f8fafc}
+.timing table{border-collapse:collapse;margin:8px 0;width:100%;max-width:920px}
+.timing th,.timing td{border:1px solid #475569;padding:5px 8px;text-align:left}
+.timing th{background:#334155;color:#e2e8f0}
+.timing .note{color:#94a3b8;line-height:1.6}
+.card{background:#1e293b;border-radius:12px;padding:14px 16px;margin-bottom:18px}
+.hd{display:flex;align-items:center;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.hd b{font-size:15px}
+.mut{color:#94a3b8;font-size:12px}
+.sync{margin-left:auto;font:inherit;font-size:12px;background:#0d9488;color:#fff;border:0;border-radius:6px;padding:5px 12px;cursor:pointer}
+.sync:hover{background:#14b8a6}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.side{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center}
+.side figcaption{font-size:12px;font-weight:600;margin-bottom:6px;text-align:center}
+.side video{width:100%;height:auto;max-height:min(62vh,720px);border-radius:8px;background:#000}
+</style>
+<h1>生产 5090 vs tela 重放 · 同 case 左右并排</h1>
+<div class="sub">左=生产基线（今天真实用户任务，5090-p 实例）；右=tela 重放（同 prompt 同图，seed 不同）。
+同素材同配方只留最新一条（音频修复版已顶掉旧版）；仅 hybrid 系配方。默认所有视频有声；点「同步播放」各路同时从头播且只留生产一路声音，之后手动点 tela 播放会恢复声音。</div>
+<div class="verdict"><b>人工验收结论（2026-12-08）</b>：除 5090-05-e8dbb8ab 外，其余 case 用 hybrid-dmad4-s6-myxx 即可；
+<b>5090-05 用 s6 有拖影，必须 hybrid-dmad4-s8 或 s10</b>。步数选择应按 case 运动强度分档。</div>
+<div class="timing"><b>时间口径与优化（2026-12-08 生产库实证）</b>
+<div class="note">生产 5090 数字取 <code>autodl_art_api_request_to_output_ready_seconds</code>，即「API 请求 → output_ready」，<b>不是纯生成</b>：
+已排除平台排队（queue_wait）和 output_ready 后的下载/哈希/上传/落库；但未排除 provider 侧首跑前等待。生产 attempt 的
+<code>execution_started_at/completed_at</code> 全为 null，无法给出 10 个 case 的纯生成时间。5090-05 可见
+<code>first_running_observed_at</code>：请求→首跑 137.2s，首跑→ready 190.0s；5090-09 为 29.0s / 228.3s。
+tela 的 <code>server_seconds</code> 也是提交→完成（含 encode/decode/IO），非纯 DiT。</div>
+<div class="note"><b>命名</b>：s6 / s8 / s10 = euler 采样 <b>6 / 8 / 10 步</b>。三档底模、DMAD fro@0.8、euler、cfg 1.0、shift 12/3 相同；差异只在步数与 spark-warmup（0.3333 / 0.25 / 0.2，均前 2 步 full attention）。<code>-myxx</code> 表示另加 MysticXXX_MMH3-V1 @0.45。</div>
+<table><tr><th>5090-05 配方（步数）</th><th>tela 服务端</th><th>生产 API→ready</th><th>tela/生产</th><th>对首跑→ready</th></tr>
+<tr><td>hybrid-dmad4-s6（6 步）</td><td>107.0s</td><td>327.2s</td><td>0.33</td><td>0.56</td></tr>
+<tr><td>hybrid-dmad4-s8（8 步）</td><td>132.4s</td><td>327.2s</td><td>0.40</td><td>0.70</td></tr>
+<tr><td>hybrid-dmad4-s10（10 步）</td><td>161.8s</td><td>327.2s</td><td>0.49</td><td>0.85</td></tr></table>
+<div class="note">同 case 下 s8 比 s6 多 25.4s（+23.7%），s10 比 s8 多 29.4s（+22.2%）。
+其余 9 个 case 默认 s6-myxx：10 case 均值 143.8s vs 生产 302.6s（0.48，仅 API→ready 口径）。</div></div>
+<section class="card"><div class="hd"><b>5090-01-4c3e5658</b><span class="mut">10s · gen_4c3e56586a654f1abd2c4d100af1cf69 · tela/生产耗时 0.24</span><button class="sync" data-k="5090-01-4c3e5658">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 408.1s</figcaption><video src="media/base-5090-01-4c3e5658.mp4" controls preload="metadata" data-k="5090-01-4c3e5658"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 98.3s · seed 1371062208</figcaption><video src="media/663.mp4" controls preload="metadata" data-k="5090-01-4c3e5658"></video></figure></div></section><section class="card"><div class="hd"><b>5090-02-1f77b005</b><span class="mut">13s · gen_1f77b005b9594698a5f584c5f3411e37 · tela/生产耗时 0.39</span><button class="sync" data-k="5090-02-1f77b005">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 445.6s</figcaption><video src="media/base-5090-02-1f77b005.mp4" controls preload="metadata" data-k="5090-02-1f77b005"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 175.3s · seed 1371062209</figcaption><video src="media/664.mp4" controls preload="metadata" data-k="5090-02-1f77b005"></video></figure></div></section><section class="card"><div class="hd"><b>5090-03-e1caf29a</b><span class="mut">14s · gen_e1caf29a04d74618a719d6fdf1b7e99b · tela/生产耗时 0.32</span><button class="sync" data-k="5090-03-e1caf29a">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8-8plus4 · 479.7s</figcaption><video src="media/base-5090-03-e1caf29a.mp4" controls preload="metadata" data-k="5090-03-e1caf29a"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 157.1s · seed 1371062210</figcaption><video src="media/690.mp4" controls preload="metadata" data-k="5090-03-e1caf29a"></video></figure></div></section><section class="card"><div class="hd"><b>5090-04-ae92da77</b><span class="mut">10s · gen_ae92da774c86472cb58f6feea8551275 · tela/生产耗时 0.56</span><button class="sync" data-k="5090-04-ae92da77">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 162.7s</figcaption><video src="media/base-5090-04-ae92da77.mp4" controls preload="metadata" data-k="5090-04-ae92da77"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 90.8s · seed 1371062211</figcaption><video src="media/666.mp4" controls preload="metadata" data-k="5090-04-ae92da77"></video></figure></div></section><section class="card"><div class="hd"><b>5090-05-e8dbb8ab</b><span class="mut">10s · gen_e8dbb8ab07664a6eb5a41dd98de0b350 · tela/生产耗时 0.33</span><button class="sync" data-k="5090-05-e8dbb8ab">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 327.2s</figcaption><video src="media/base-5090-05-e8dbb8ab.mp4" controls preload="metadata" data-k="5090-05-e8dbb8ab"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 107.1s · seed 1371062212</figcaption><video src="media/667.mp4" controls preload="metadata" data-k="5090-05-e8dbb8ab"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6 · 107.0s · seed 1371062212</figcaption><video src="media/673.mp4" controls preload="metadata" data-k="5090-05-e8dbb8ab"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s8 · 132.4s · seed 1371062212</figcaption><video src="media/674.mp4" controls preload="metadata" data-k="5090-05-e8dbb8ab"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s10 · 161.8s · seed 1371062212</figcaption><video src="media/689.mp4" controls preload="metadata" data-k="5090-05-e8dbb8ab"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s8-myxx · 137.9s · seed 1371062212</figcaption><video src="media/701.mp4" controls preload="metadata" data-k="5090-05-e8dbb8ab"></video></figure></div></section><section class="card"><div class="hd"><b>5090-06-bbdba513</b><span class="mut">14s · gen_bbdba5137c0d460cb33583de7ef38340 · tela/生产耗时 0.5</span><button class="sync" data-k="5090-06-bbdba513">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 283.6s</figcaption><video src="media/base-5090-06-bbdba513.mp4" controls preload="metadata" data-k="5090-06-bbdba513"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 146.1s · seed 1371062213</figcaption><video src="media/688.mp4" controls preload="metadata" data-k="5090-06-bbdba513"></video></figure></div></section><section class="card"><div class="hd"><b>5090-07-8f031114</b><span class="mut">15s · gen_8f0311148b1e4f9d86d862b699588de0 · tela/生产耗时 0.86</span><button class="sync" data-k="5090-07-8f031114">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 227.9s</figcaption><video src="media/base-5090-07-8f031114.mp4" controls preload="metadata" data-k="5090-07-8f031114"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 196.5s · seed 1371062214</figcaption><video src="media/669.mp4" controls preload="metadata" data-k="5090-07-8f031114"></video></figure></div></section><section class="card"><div class="hd"><b>5090-08-66b64397</b><span class="mut">12s · gen_66b643975c354091ad88f5dd7223fd83 · tela/生产耗时 0.66</span><button class="sync" data-k="5090-08-66b64397">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 186.0s</figcaption><video src="media/base-5090-08-66b64397.mp4" controls preload="metadata" data-k="5090-08-66b64397"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 122.5s · seed 1371062215</figcaption><video src="media/670.mp4" controls preload="metadata" data-k="5090-08-66b64397"></video></figure></div></section><section class="card"><div class="hd"><b>5090-09-4d4f554e</b><span class="mut">12s · gen_4d4f554eb1834df39ceda49d069be3fa · tela/生产耗时 0.6</span><button class="sync" data-k="5090-09-4d4f554e">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 257.3s</figcaption><video src="media/base-5090-09-4d4f554e.mp4" controls preload="metadata" data-k="5090-09-4d4f554e"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 154.5s · seed 1371062216</figcaption><video src="media/671.mp4" controls preload="metadata" data-k="5090-09-4d4f554e"></video></figure></div></section><section class="card"><div class="hd"><b>5090-10-f266fc9d</b><span class="mut">15s · gen_f266fc9d6ff94d819f81c7e2ac6c306f · tela/生产耗时 0.79</span><button class="sync" data-k="5090-10-f266fc9d">▶ 同步播放</button></div><div class="pair"><figure class="side"><figcaption>生产 5090 · u22-ultimate-wenxi-int8 · 247.8s</figcaption><video src="media/base-5090-10-f266fc9d.mp4" controls preload="metadata" data-k="5090-10-f266fc9d"></video></figure><figure class="side"><figcaption>tela · hybrid-dmad4-s6-myxx · 196.3s · seed 1371062217</figcaption><video src="media/672.mp4" controls preload="metadata" data-k="5090-10-f266fc9d"></video></figure></div></section>
+<script>
+// 同一 case 手动播放时只许一路在播（互斥）；同步播放期间挂起互斥
+const syncing = new Set();
+const syncMuted = new WeakSet();
+document.querySelectorAll('video').forEach(v => {
+  v.addEventListener('play', () => {
+    if (syncing.has(v.dataset.k)) return;
+    if (syncMuted.has(v)) { v.muted = false; syncMuted.delete(v); }  // 手动播 tela 时恢复同步播前的声音
+    document.querySelectorAll(`video[data-k="${v.dataset.k}"]`).forEach(o => {
+      if (o !== v) o.pause();
+    });
+  });
+});
+document.querySelectorAll('.sync').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const k = btn.dataset.k;
+    const vs = [...document.querySelectorAll(`video[data-k="${k}"]`)];
+    syncing.add(k);
+    vs.forEach((v, i) => {
+      v.currentTime = 0;
+      v.muted = i > 0;                     // 同步播只留第一路（生产）声音
+      if (i > 0) syncMuted.add(v); else syncMuted.delete(v);
+    });
+    Promise.all(vs.map(v => v.play().catch(() => {}))).finally(() => {
+      setTimeout(() => syncing.delete(k), 300);
+    });
+  });
+});
+</script>
+</html>
