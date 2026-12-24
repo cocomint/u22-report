@@ -1,0 +1,283 @@
+<!doctype html><html lang="zh"><meta charset="utf-8">
+<title>蛋卷 · 整部32镜 — 生产 U22 vs stg tela s8（original 参考图）</title>
+<style>
+body{background:#0f172a;color:#e5e7eb;font:14px/1.6 -apple-system,"PingFang SC",sans-serif;margin:0 auto;padding:24px;max-width:1200px}
+h1{font-size:20px} h3{margin:26px 0 6px;color:#93c5fd}
+.meta{background:#1e293b;border-radius:8px;padding:14px 18px;margin:12px 0}
+.meta td{padding:3px 14px 3px 0;vertical-align:top}
+.cols{display:flex;gap:14px;justify-content:center} .cols figure{flex:0 1 340px;margin:0;text-align:center}
+figure video{width:100%;max-width:320px;border-radius:8px;background:#000;display:block;margin:0 auto} figcaption{color:#94a3b8;margin-bottom:6px;font-size:12px}
+.sync{background:#f97316;border:0;color:#fff;padding:6px 14px;border-radius:6px;cursor:pointer;margin:8px 0}
+.timing{color:#cbd5e1;font-size:13px;margin-bottom:8px}
+.dur{color:#64748b;font-size:13px}
+.ok{color:#4ade80} .note{color:#fbbf24}
+nav{position:sticky;top:0;background:#0f172a;padding:8px 0;z-index:9;font-size:12px}
+nav a{color:#93c5fd;margin-right:6px;text-decoration:none}
+.pair{border-bottom:1px solid #1e293b;padding-bottom:18px}
+</style>
+<h1>蛋卷 · 整部 32 镜对比<br>生产 U22（5090 ComfyUI） vs stg tela s8（4080s · original 参考图直喂）</h1>
+<div class="meta"><table>
+<tr><td>口径</td><td>同素材原图（全尺寸 PNG，stg 侧 asset_render_copy.mode=pause_new 直喂）· 同生产强化后 prompt 逐字（skip_enhancement）· 同分辨率/时长/画幅 · seed 两边均随机</td></tr>
+<tr><td>总耗时</td><td>生产 12132s（avg 379s，含强化）· stg tela 11957s（avg 373s，无强化、单机串行含排队）</td></tr>
+<tr><td>链接时效</td><td class="note">7 天签名 URL（至 2026-12-31），产物 7 天保留期同日到期；到期后需重签或转公开桶。无需登录即可观看。</td></tr>
+<tr><td>引擎差异</td><td>tela refs 带 :0.9mp 引擎重采样；U22 图内 megapixels=1.5。色调/质感差异属配方特性（DMAD 8步蒸馏 vs U22 多步）</td></tr>
+</table></div>
+<nav><a href="#s1">01</a> <a href="#s2">02</a> <a href="#s3">03</a> <a href="#s4">04</a> <a href="#s5">05</a> <a href="#s6">06</a> <a href="#s7">07</a> <a href="#s8">08</a> <a href="#s9">09</a> <a href="#s10">10</a> <a href="#s11">11</a> <a href="#s12">12</a> <a href="#s13">13</a> <a href="#s14">14</a> <a href="#s15">15</a> <a href="#s16">16</a> <a href="#s17">17</a> <a href="#s18">18</a> <a href="#s19">19</a> <a href="#s20">20</a> <a href="#s21">21</a> <a href="#s22">22</a> <a href="#s23">23</a> <a href="#s24">24</a> <a href="#s25">25</a> <a href="#s26">26</a> <a href="#s27">27</a> <a href="#s28">28</a> <a href="#s29">29</a> <a href="#s30">30</a> <a href="#s31">31</a> <a href="#s32">32</a></nav>
+<section class="pair" id="s1">
+<h3>01 · 进门遭泼茶 / 收箱落座亮女主人身份 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>381s</b>（含强化） · stg tela <b>351s</b>（跳过强化） · <span class="ok">Δ-30s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_35dd4922eaa2</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_c704fd138e9a49a8b9f90ec05c629609/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=ipGKOBbtNqHB8nNaawgi15jUJOg%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_99602abff33c</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_4c149aa95e244d92a63bf13ddbd67f97/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=75SWgUoOiWGHOQxIZAO1bANcKfQ%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s2">
+<h3>02 · 假意认姐与丢纸巾 <span class="dur">14s</span></h3>
+<div class="timing">生产 <b>347s</b>（含强化） · stg tela <b>590s</b>（跳过强化） · <span class="note">Δ+243s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_a928ba05f0d0</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_1140faa5f45b470d8854340351905082/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=ZKCsIMrJFOks3hO16H0U7%2BWuNaw%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_8029fefc5653</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_4e4bce5bb7944ac8bfd6277dfe682f1c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=uIDZpUyyV%2BJBNJxnDlr4teDxZSo%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s3">
+<h3>03 · 点破私厨身份与问许嘉豪去向 <span class="dur">14s</span></h3>
+<div class="timing">生产 <b>382s</b>（含强化） · stg tela <b>363s</b>（跳过强化） · <span class="ok">Δ-19s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_926ece7d618a</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_781ef769523d4d7d8f774077d45b39ee/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=UhKT%2FMp%2Bv%2B%2BRoK3JZneaGYz%2Ft6k%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_b179b604c1e7</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_2696877458f94e51a622888885b74011/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=NAtfRj2OR1yz8Jc1jwX9ZMmRf2w%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s4">
+<h3>04 · 盯住衣裙质问 <span class="dur">14s</span></h3>
+<div class="timing">生产 <b>421s</b>（含强化） · stg tela <b>760s</b>（跳过强化） · <span class="note">Δ+339s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_58e16f0781af</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_bb3eb134fa354c4db2447d6fe14d0777/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=Rft7Dye6TNurkMnMn1kAelnSM9w%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_17b0ed881329</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_17387c2a3178465fbc35a70aad9fdfe2/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=WPxB%2BOvBU7bepEISeZDPaMZ12ik%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s5">
+<h3>05 · 抱臂冷笑与偏心炫耀 <span class="dur">14s</span></h3>
+<div class="timing">生产 <b>330s</b>（含强化） · stg tela <b>704s</b>（跳过强化） · <span class="note">Δ+374s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_5a003404f7c8</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_f4c9cbe6e984480da008b629652ea694/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=J712JcCGsu1ORlA%2B5ca4B%2Bci3z0%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_75227351a970</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_47c4dedf868a45e599f969f6b895d061/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=cfHOuJSm3VAIqZo00nKjAwt0UUs%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s6">
+<h3>06 · 揭前夫旧账怒斥 <span class="dur">13s</span></h3>
+<div class="timing">生产 <b>473s</b>（含强化） · stg tela <b>356s</b>（跳过强化） · <span class="ok">Δ-117s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_33308f8a3c83</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_e940784eb266481996ba5c895ad457c7/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=92DCc%2BEiW3fAYYSquCdq9s%2FDuvI%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_de021cf1a00a</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_5f0de1980d744f79ba3edb72d260de42/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=rrEhp5a8caBJ5n7S3yFp2XDVZxs%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s7">
+<h3>07 · 撕破脸与夫妻名分对峙 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>355s</b>（含强化） · stg tela <b>389s</b>（跳过强化） · <span class="note">Δ+34s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_e389af37315e</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_a44793abcad043bb9b7fda4e4715cd65/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=I2D6FQNnaMNlS9hZBW7qD6vL4fU%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_e9eb5f7b2a3d</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_6544fc5a8eb146589e2ed0f028a7315c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=%2B9DVx3wB6sL4l4PwjWT417P8TFk%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s8">
+<h3>08 · 逐件炫耀首饰 / 揭穿小职员与副卡真相 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>502s</b>（含强化） · stg tela <b>409s</b>（跳过强化） · <span class="ok">Δ-93s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_e2b94f61bac0</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_0cc5914dc4f1408b8d595c1602f068bd/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=cjWhvc3z4w%2BXlS%2BzNPc8RNh255w%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_c739b7b04a64</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_e42e3445cefc4879bce9820d7cb959ee/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=w3VxNUz6xtbKHuYXq7j31rU3gK0%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s9">
+<h3>09 · 法律追偿与大笑质疑 <span class="dur">10s</span></h3>
+<div class="timing">生产 <b>248s</b>（含强化） · stg tela <b>311s</b>（跳过强化） · <span class="note">Δ+63s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_252974eb7abd</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_f84e45c2222f4b01aaf5df6fe6347ee1/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=xhKIjaMHGOUn6uExV4hhDUpVwYc%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_2b27d70f056f</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_de79b0280d4d464099b31e80e7e1ae4a/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=ceAVgBpWyUoRFLwFcosfcA9Qezw%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s10">
+<h3>10 · 夸口召许嘉豪并娇声通话 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>514s</b>（含强化） · stg tela <b>419s</b>（跳过强化） · <span class="ok">Δ-95s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_2f3b37dc1d03</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_0ab0692055c64f05bb82ce4d9b8037d7/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=e9aohkaawWLNRMjw4fUF4xNNvag%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_6a9a38bcaa97</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_32a38fa4f7504d56a512fde983b36eb7/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=5M0Cn0IVBMsaPgXIGLNg1KtHJKE%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s11">
+<h3>11 · 摔手机放话与茶楼回击 <span class="dur">14s</span></h3>
+<div class="timing">生产 <b>389s</b>（含强化） · stg tela <b>361s</b>（跳过强化） · <span class="ok">Δ-28s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_d5a627ebc39d</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_e5ff1d886fab47cb9472a23b66447484/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=3He%2F7IBV8ZzYcJRmKO66ZtwBu7c%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_7340647a6755</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_eb2de6b17f2d4cb7af7e0c7b5b33648e/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=X3oxDDJ5XjGHGi2Ohu2VcGKAKwE%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s12">
+<h3>12 · 赵凯提礼盒进门 <span class="dur">11s</span></h3>
+<div class="timing">生产 <b>401s</b>（含强化） · stg tela <b>350s</b>（跳过强化） · <span class="ok">Δ-51s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_5ce4cd1068fa</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_ba3c67299b534f7dbd33250352e13d3a/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=HouKe9JD5qlnD5Spzyu90jo7Apw%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_80c5b3479f35</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_2b5772e912e14e9997164cb2a916153e/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=pUR66z%2ByboNbs5glGG9mNbx0Q%2FY%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s13">
+<h3>13 · 苏曼妮绕盒估价 <span class="dur">12s</span></h3>
+<div class="timing">生产 <b>354s</b>（含强化） · stg tela <b>311s</b>（跳过强化） · <span class="ok">Δ-43s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_8687b25cc21b</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_f7aae96f52a74cce9383f7fb4e09bdcb/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=AZICgyaSVrD6i4neJ9yuDIcU9y0%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_96e74690bbc7</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_f8fc20f42cdb4ac6bcd33bee58addb7b/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=fqGnkThefo%2BBPl2dITKieCFcSE8%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s14">
+<h3>14 · 三百五百估价与江晚棠落座 <span class="dur">10s</span></h3>
+<div class="timing">生产 <b>245s</b>（含强化） · stg tela <b>433s</b>（跳过强化） · <span class="note">Δ+188s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_9b53d05f9870</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_9e34b50ae2874263b5aad83880dfc27c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=au7alQrFIcKeUA7VO3e1Tlfo6d4%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_f9b40125358c</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_fb73199b417f4c7d89d4bd5944ad4342/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=kCJ9HD3h4tXYO6ECjEMEB%2Ba8Sbc%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s15">
+<h3>15 · 开箱报价二十九块九 <span class="dur">14s</span></h3>
+<div class="timing">生产 <b>494s</b>（含强化） · stg tela <b>359s</b>（跳过强化） · <span class="ok">Δ-135s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_77f01f3fb078</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_f9155c0883dd494f963e88e3ac68570e/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=BGQo%2FsBNUY6NXgL3UzsUpfp6yPo%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_ce63a42be81b</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_70282c04e90144e6b402d69a4e97d89d/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=k2BIOEjTUicget535AuAg9V2s%2FA%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s16">
+<h3>16 · 质疑垫空与转箱点数 <span class="dur">13s</span></h3>
+<div class="timing">生产 <b>452s</b>（含强化） · stg tela <b>386s</b>（跳过强化） · <span class="ok">Δ-66s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_482fb8e021aa</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_58613d1e43164c58aebfbbf9ee3b4a2c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=5mKnLW5f7bq3ey373iBX2OPsURQ%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_d9e0347ce390</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_e96ca9c1b88446bf92dbc763e625b53d/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=MGp4LUA9biPLmVL9dLbKucUmLsA%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s17">
+<h3>17 · 拆包掰开蛋卷看断面 <span class="dur">12s</span></h3>
+<div class="timing">生产 <b>325s</b>（含强化） · stg tela <b>524s</b>（跳过强化） · <span class="note">Δ+199s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_c68fe3749d63</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_2adb12efc91e4a819ccd6587cb8284e6/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=RFBG7kRsTPxs2WEaCamknweIfUc%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_fb908fd3b66c</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_2f95d0e30b1042cca0d92f9cc6002ef2/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=nyjOQkewXRIy%2F5uZtqkUlwfvBdc%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s18">
+<h3>18 · 试吃蛋卷细说口感 <span class="dur">13s</span></h3>
+<div class="timing">生产 <b>290s</b>（含强化） · stg tela <b>347s</b>（跳过强化） · <span class="note">Δ+57s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_908cf6db2761</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_ff01eef85148471aa3be7a7fb8891477/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=1EO9Ylu2ktjVTEE2XWryWNYtYhg%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_658ae28ae2ca</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_dcbd50c1533b4ccba62e05f47d149e12/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=WVErk0pc37eZvXapk8S%2BYA98cyM%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s19">
+<h3>19 · 赵凯讲原料与苏曼妮拈半根 / 苏曼妮质疑易碎与整箱运输 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>443s</b>（含强化） · stg tela <b>565s</b>（跳过强化） · <span class="note">Δ+122s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_a0efcfccbfef</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_1ce64960274f455ca341272a4e7b776b/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=UaioDX4ryAvJiYOulQ0GWXDM%2FC0%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_69bc3ea04f16</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_b118ceaa579743d88159a9a929fc8168/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=7DYqdFLWC7Y1RmCGz7VocCk1lvs%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s20">
+<h3>20 · 独立封装与分吃方便 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>452s</b>（含强化） · stg tela <b>597s</b>（跳过强化） · <span class="note">Δ+145s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_f51fb70098d1</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_65777158b1b4402392bf8521401cfa69/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=g9wg2WzRKHnhVMGyhkHA7yaeyjs%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_5c774c5afd5a</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_e26bd953f1704cc6a14f3396bbdd28a4/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=bY0VGfNIhsavfgW134JpZwfXS%2BA%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s21">
+<h3>21 · 推礼盒敲盒面报福利价 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>683s</b>（含强化） · stg tela <b>414s</b>（跳过强化） · <span class="ok">Δ-269s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_36d190e3ffa2</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_462d618d37b64adaaa76c69b923e0bdb/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=rwDTQfIKl7FQQauHpCsvLX91jCs%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_3112ed5942f9</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_10f891c81b7d49af8092ef7391ed4166/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=WD4Urf0A1Zx2gmhj9vNGrJ5Yuqg%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s22">
+<h3>22 · 赵凯领命退场 <span class="dur">13s</span></h3>
+<div class="timing">生产 <b>347s</b>（含强化） · stg tela <b>213s</b>（跳过强化） · <span class="ok">Δ-134s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_8e7ac2030a53</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_1f4e9de1008042af9ce38c4cb8023e4f/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=WW3sVRze1ymxIAhOL6vCiGPjKhE%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_cf4cf294d898</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_e1b044c5370a4ee884f4d75568a36d81/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=GphUEtJ88uS4EmMboqvDyEX%2BjPU%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s23">
+<h3>23 · 苏曼妮嘴硬与门锁响 / 许嘉豪蒙眼摸进错搂江晚棠 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>436s</b>（含强化） · stg tela <b>328s</b>（跳过强化） · <span class="ok">Δ-108s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_0845d3672552</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_49a42915aa3f4b0b8bb621ee911b6985/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=Lm12PT3zNWfNVBv%2BQu9T%2BL1B2AQ%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_aadbb911073a</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_19cfa73bccd34f4eb02949d6a47bb9a2/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=pNhbQt5f%2FcaZJIRzj8XnqICcXRs%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s24">
+<h3>24 · 扯眼罩惊觉抱错人 <span class="dur">12s</span></h3>
+<div class="timing">生产 <b>321s</b>（含强化） · stg tela <b>173s</b>（跳过强化） · <span class="ok">Δ-148s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_830e88bab3ff</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_64a10231167a4bda861a0f1f0f6a8f4c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=Bf43bS1nwiVOSIZpGnObhRpvjT8%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_13b266d55f8b</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_592d76eac5364f178430bab0e261b8ed/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=hy8dMsfi7ivoMscuqYoFT8L5QXw%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s25">
+<h3>25 · 捂嘴使眼色与赔笑解释 <span class="dur">8s</span></h3>
+<div class="timing">生产 <b>408s</b>（含强化） · stg tela <b>110s</b>（跳过强化） · <span class="ok">Δ-298s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_d131ea389eb3</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_3337464e32bc421096a6516ace54edf0/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=NactAsd3fL2FVZ2Py0GO1Kzb0X8%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_af87feaa4277</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_febeec5382fc43308d15bdb02ce15698/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=O8lq0xV1LxPj1%2FAhu%2FvOkWoRExE%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s26">
+<h3>26 · 苏曼妮拽臂逼婚与许嘉豪甩锅 <span class="dur">12s</span></h3>
+<div class="timing">生产 <b>260s</b>（含强化） · stg tela <b>223s</b>（跳过强化） · <span class="ok">Δ-37s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_770068b57322</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_a308edd77f834eed96f4402062a5cd17/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=FUIV8yn%2FygRns9LNbDxrNRddPPs%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_97f8ed98b394</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_ff13953d67ad45d9befa43560855031e/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=ZUQxG0JN%2F0Z%2BLCSplfKN3mRFAl0%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s27">
+<h3>27 · 耳光扇苏曼妮与捧手哀求 / 抽手让苏曼妮看清渣男 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>305s</b>（含强化） · stg tela <b>339s</b>（跳过强化） · <span class="note">Δ+34s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_aa5a7a4a5415</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_445d85ec6914419393c06678abd21d07/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=HauFMeXxFSbPsEErxxwBtFkrDG0%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_bc13350b7f8c</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_67fe07dba29e464ea2621b964f18627a/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=Bcny5P%2BSiAOGFrhaPm2F6czEERs%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s28">
+<h3>28 · 冷斥许嘉豪净身出户 <span class="dur">12s</span></h3>
+<div class="timing">生产 <b>378s</b>（含强化） · stg tela <b>214s</b>（跳过强化） · <span class="ok">Δ-164s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_d43c484ecfa1</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_070c4a4fb55d42dba8b39dadc2f0a413/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=LGerinOYNze8cotv%2FiQC%2BGcNW%2BE%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_831e8d574a43</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_274a61d365f7486aaa0a7d3476a26561/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=uu0rUFWRobG6nK8S44GxFHVT6sQ%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s29">
+<h3>29 · 拽袖耍赖与一字一顿离婚 / 江晚棠离场与苏曼妮蹲坐 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>424s</b>（含强化） · stg tela <b>270s</b>（跳过强化） · <span class="ok">Δ-154s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_8a7c30b9ed3f</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_7544c1438f5e4680bc89a1791ad8419a/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=dxMhmgLjkUukyXn2VooUaKXY1GA%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_170c247a81a5</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_47b2499fe16046ce90625a266d04751c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=%2FK2oNXA%2BTpPsWEFN1RbOAoNcWEo%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s30">
+<h3>30 · 结尾暖光捧盒开讲 <span class="dur">12s</span></h3>
+<div class="timing">生产 <b>200s</b>（含强化） · stg tela <b>241s</b>（跳过强化） · <span class="note">Δ+41s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_952e940aa6e7</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_97883dbeb75a48449eeda4b8b3717fd1/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=ENaYgu4Bw2oPb3h%2FEiNDuygEC8s%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_ba2f8d92ddb8</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_df22099078b6409080051d5a4f8feaa7/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=Ph4N840u2xN9vl272CCK8i0%2BdzM%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s31">
+<h3>31 · 结尾捧盒报福利价 <span class="dur">15s</span></h3>
+<div class="timing">生产 <b>376s</b>（含强化） · stg tela <b>306s</b>（跳过强化） · <span class="ok">Δ-70s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_099eb8518a11</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_0285fe4fe1ac4c14958ea6fe3315fbb2/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=cgGcjkp21AbCq7L7ASVzhMGiF1Y%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_94409693e989</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_f670609f9a794185abc4c512af7ef72c/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=zYnbfzx3DkTtcHwViwjFqcAlIQQ%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section><section class="pair" id="s32">
+<h3>32 · 新镜头 <span class="dur">6s</span></h3>
+<div class="timing">生产 <b>196s</b>（含强化） · stg tela <b>241s</b>（跳过强化） · <span class="note">Δ+45s</span></div>
+<div class="cols">
+<figure><figcaption>生产 U22 · gen_b48c13df80c0</figcaption><video src="https://shot-foundary-output.oss-cn-hangzhou.aliyuncs.com/prod/generations/users/usr_d1761a1b09ca4c7baa43527d40541a29/job_7449c583e8c141858b9f833705bd1c14/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719773&Signature=WrDJgCg7pufUs4WVBTNSVAnVCeY%3D" controls preload="none"></video></figure>
+<figure><figcaption>stg tela s8 original · gen_5e8062965fe3</figcaption><video src="https://shot-foundary-output-pre.oss-cn-shanghai.aliyuncs.com/pre/generations/users/usr_a13661f89481443483d6ff7e300de738/job_1213382df64f466e924d25f02a79c58d/attempt-1/primary.mp4?OSSAccessKeyId=LTAI5t94rdD9yZeo3W5MLqqB&Expires=1798719759&Signature=K45VCVf887Ac72lLVQVYvN1i%2FGo%3D" controls preload="none"></video></figure>
+</div>
+<button class="sync" onclick="const vs=this.parentElement.querySelectorAll('video');vs.forEach(v=>{v.currentTime=0;v.play();})">▶ 本镜同步播放</button>
+</section>
+</html>
